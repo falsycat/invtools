@@ -1,0 +1,4 @@
+numpy
+pubnub>=10.4.1
+python-socketio[asyncio_client]
+pandas
