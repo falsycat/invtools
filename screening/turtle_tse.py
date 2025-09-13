@@ -1,3 +1,6 @@
+# This script screens companies listed on TSE based on Turtle's method
+# Usage: Just run after `dump/tse.py ohlc`
+
 import math
 import sys
 import os

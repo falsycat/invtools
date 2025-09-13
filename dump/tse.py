@@ -1,3 +1,11 @@
+# Dumps information of all companies listed on TSE
+# Usage:
+#   dump/tse.py [targets...]
+#   targets:
+#     list    : a list of companies listed on TSE
+#     ohlc    : daily candlestick for all listed companies
+#     stat_all: fetch all statements fully for all listed companies
+
 import numpy as np
 import os
 import pandas as pd
